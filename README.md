@@ -1,6 +1,14 @@
+![Lentera Cover](docs/images/cover.jpg)
+
 # Lentera
 
 Aplikasi Android layanan kampus untuk pelaporan insiden mahasiswa (**Siaga**) dan pengelolaan magang (**Magang Hub**) berbasis **Supabase**.
+
+## Preview Tampilan
+
+| Dashboard Mahasiswa | Dashboard Siaga | Dashboard Magang |
+| :---: | :---: | :---: |
+| ![Dashboard Mahasiswa](docs/images/dashboard-mahasiswa.jpg) | ![Dashboard Siaga](docs/images/dashboard-siaga.jpg) | ![Dashboard Magang](docs/images/dashboard-magang.jpg) |
 
 ## Ringkasan
 
